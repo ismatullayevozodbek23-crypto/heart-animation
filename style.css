@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    background: #000;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    perspective: 1000px;
+}
+
+#ui {
+    position: relative;
+    width: 0;
+    height: 0;
+    transform-style: preserve-3d;
+    animation: rotate 15s linear infinite;
+}
+
+.love_word {
+    position: absolute;
+    color: #ea80b0;
+    font-size: 1.2rem;
+    font-family: sans-serif;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ea80b0;
+    white-space: nowrap;
+}
+
+@keyframes rotate {
+    0% { transform: rotateY(0deg) rotateX(10deg); }
+    100% { transform: rotateY(360deg) rotateX(10deg); }
+}
